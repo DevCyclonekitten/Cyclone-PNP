@@ -50,10 +50,32 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.5,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -187,7 +209,16 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.3,
+        0.5,
+        0.75,
+        1.0,
+        1.5,
+        2.0,
+        4.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -214,7 +245,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -510,6 +546,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
+      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -640,7 +677,7 @@
         "uuid": "48949b0d-f103-41cb-978d-7abd4fb79ac0"
       }
     ],
-    "used_designators": "",
+    "used_designators": "H1-4,#PWR1-5,#PWR10-11,#PWR18-61,#PWR82-85,TP1-31,JP1-6,R1-6,R9-14,R23,R26-28,R30-52,F2-5,U1-8,U13,Q5-10,J1-2,J5-7,J10,J15,J21,J23-24,J29,J31,C1-4,C6-7,C11,C17,C19-26,C59-60,C62-63,D1-3,D11-12,A1",
     "variants": []
   },
   "sheets": [
@@ -653,8 +690,8 @@
       "drivers"
     ],
     [
-      "b0bdba47-9d7c-40a6-a293-c44bbf5718dd",
-      "mcu"
+      "3f0ac0ed-fc7d-48bf-a254-4766880db3c9",
+      "mcu-rp2040"
     ],
     [
       "e68d1e89-a08b-4d04-83dd-8f9658d0be30",
@@ -673,8 +710,8 @@
       "stepstick3"
     ],
     [
-      "831b5c9f-9032-48fc-83f8-093169df5351",
-      "stepstick4"
+      "c347c0a9-d582-4607-8a62-8917ce0a6049",
+      "testing"
     ],
     [
       "c9d4ddcd-0870-490c-afbb-5a35efa146c5",
@@ -682,7 +719,7 @@
     ],
     [
       "26748b00-d401-49da-bf30-d927f40c71e9",
-      "mosfets"
+      "vacuum system"
     ],
     [
       "ddf22941-8654-4218-a7a0-51df4748accf",
@@ -707,6 +744,26 @@
     [
       "efc3171a-49ae-4d36-b64c-c049da8f3f30",
       "inputs"
+    ],
+    [
+      "b305f056-660e-48a6-a70c-60e56f766790",
+      "testing-slice"
+    ],
+    [
+      "1fd90f99-5910-464b-a158-ac6cb6789d77",
+      "testing-slice1"
+    ],
+    [
+      "e9ce0002-1517-4846-a1b5-dbd4a2d2b090",
+      "testing-slice2"
+    ],
+    [
+      "98fc8d4f-6f79-49c7-bfb2-5ba090256b29",
+      "testing-slice3"
+    ],
+    [
+      "1e69b65a-d283-4873-8c6c-c84a8239a10f",
+      "testing-slice4"
     ]
   ],
   "text_variables": {},

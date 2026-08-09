@@ -1,0 +1,396 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "961befc2-ea27-49c2-9416-c0b0e0b341dc")
+	(paper "A4")
+	(lib_symbols)
+	(junction
+		(at 109.22 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "73f62a96-65d6-480e-900c-39badbb3f5da")
+	)
+	(junction
+		(at 109.22 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eb0ecea2-ad5a-40fe-a52c-08bdf425476a")
+	)
+	(junction
+		(at 109.22 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fde0a098-a159-4a17-897b-4d5c832f3c1e")
+	)
+	(wire
+		(pts
+			(xy 109.22 101.6) (xy 110.49 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "002f7f34-71e4-458e-bec4-59babdf1e7d7")
+	)
+	(wire
+		(pts
+			(xy 109.22 91.44) (xy 110.49 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28a62aa4-cf2f-4c11-ae9f-2977b0ee6594")
+	)
+	(wire
+		(pts
+			(xy 110.49 80.01) (xy 109.22 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "419f4cdd-d4e0-4a4a-8b86-fa27bcd38eb8")
+	)
+	(wire
+		(pts
+			(xy 109.22 121.92) (xy 110.49 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "704537ef-73ad-43b3-8fdb-6e2fdafa1c5d")
+	)
+	(wire
+		(pts
+			(xy 109.22 111.76) (xy 109.22 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d1736a0-45f9-4465-9ea4-fec3b71c8488")
+	)
+	(wire
+		(pts
+			(xy 109.22 91.44) (xy 109.22 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7e203e4-6827-4680-af27-5ffb13eeb717")
+	)
+	(wire
+		(pts
+			(xy 109.22 101.6) (xy 109.22 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5cb1130-e3f5-4147-89ef-01e274244f01")
+	)
+	(wire
+		(pts
+			(xy 109.22 80.01) (xy 109.22 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3ab27f4-83ac-4e6c-89a2-0a7b5f39ff73")
+	)
+	(wire
+		(pts
+			(xy 109.22 111.76) (xy 110.49 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f85199ef-b772-4caf-8090-2cf869281df8")
+	)
+	(sheet
+		(at 110.49 119.38)
+		(size 12.7 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1e69b65a-d283-4873-8c6c-c84a8239a10f")
+		(property "Sheetname" "testing-slice4"
+			(at 110.49 118.6684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "testing-slice.kicad_sch"
+			(at 110.49 125.0446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LINKED" input
+			(at 110.49 121.92 180)
+			(uuid "198c5980-cbb3-48bd-9c78-1b814f66ddd4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Cyclone-PNP-Mainboard"
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/c347c0a9-d582-4607-8a62-8917ce0a6049"
+					(page "21")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 110.49 88.9)
+		(size 12.7 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1fd90f99-5910-464b-a158-ac6cb6789d77")
+		(property "Sheetname" "testing-slice1"
+			(at 110.49 88.1884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "testing-slice.kicad_sch"
+			(at 110.49 94.5646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LINKED" input
+			(at 110.49 91.44 180)
+			(uuid "8957cda2-5b7a-4a63-96af-72b7c6e15625")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Cyclone-PNP-Mainboard"
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/c347c0a9-d582-4607-8a62-8917ce0a6049"
+					(page "18")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 110.49 109.22)
+		(size 12.7 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "98fc8d4f-6f79-49c7-bfb2-5ba090256b29")
+		(property "Sheetname" "testing-slice3"
+			(at 110.49 108.5084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "testing-slice.kicad_sch"
+			(at 110.49 114.8846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LINKED" input
+			(at 110.49 111.76 180)
+			(uuid "5db3c1ca-6083-4738-b246-b2dc3e742ee9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Cyclone-PNP-Mainboard"
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/c347c0a9-d582-4607-8a62-8917ce0a6049"
+					(page "20")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 110.49 77.47)
+		(size 12.7 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b305f056-660e-48a6-a70c-60e56f766790")
+		(property "Sheetname" "testing-slice"
+			(at 110.49 76.7584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "testing-slice.kicad_sch"
+			(at 110.49 83.1346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LINKED" input
+			(at 110.49 80.01 180)
+			(uuid "c76824ce-b2fc-4813-bf28-8b8739e26c2a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Cyclone-PNP-Mainboard"
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/c347c0a9-d582-4607-8a62-8917ce0a6049"
+					(page "17")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 110.49 99.06)
+		(size 12.7 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e9ce0002-1517-4846-a1b5-dbd4a2d2b090")
+		(property "Sheetname" "testing-slice2"
+			(at 110.49 98.3484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "testing-slice.kicad_sch"
+			(at 110.49 104.7246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LINKED" input
+			(at 110.49 101.6 180)
+			(uuid "037a067d-1800-49e1-84bb-5d42256728f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Cyclone-PNP-Mainboard"
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/c347c0a9-d582-4607-8a62-8917ce0a6049"
+					(page "19")
+				)
+			)
+		)
+	)
+)

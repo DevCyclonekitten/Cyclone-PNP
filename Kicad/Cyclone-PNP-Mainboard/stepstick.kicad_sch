@@ -2194,145 +2194,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+24V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+24V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+24V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+24V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+24V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_names
@@ -2469,10 +2330,14 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:GND"
+		(symbol "power:Earth"
 			(power global)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2490,7 +2355,7 @@
 					)
 				)
 			)
-			(property "Value" "GND"
+			(property "Value" "Earth"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2522,7 +2387,158 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(property "Description" "Power symbol creates a global label with name \"Earth\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global ground gnd"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Earth_0_1"
+				(polyline
+					(pts
+						(xy -0.635 -1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.127 -2.54) (xy 0.127 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Earth_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:VBUS"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VBUS"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VBUS\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2544,10 +2560,34 @@
 					)
 				)
 			)
-			(symbol "GND_0_1"
+			(symbol "VBUS_0_1"
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -2558,12 +2598,11 @@
 					)
 				)
 			)
-			(symbol "GND_1_1"
+			(symbol "VBUS_1_1"
 				(pin power_in line
-					(at 0 0 270)
+					(at 0 0 90)
 					(length 0)
-					(hide yes)
-					(name "GND"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2583,12 +2622,6 @@
 		)
 	)
 	(junction
-		(at 129.54 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "17833e84-56d8-48c8-970d-950e57b60bb6")
-	)
-	(junction
 		(at 125.73 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2601,28 +2634,34 @@
 		(uuid "2b69f4ad-4a4e-45b1-aaf9-238b57d7ed90")
 	)
 	(junction
-		(at 129.54 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "70c5ec24-c5d7-4cc6-a126-f3481ebb951d")
-	)
-	(junction
 		(at 119.38 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7908b7f2-6f87-4ff7-90df-c20d18b1f3a0")
+		(uuid "4ba9a19f-6397-44bb-9e16-0b8990da8d6a")
+	)
+	(junction
+		(at 129.54 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "56a2c6c2-8166-407b-be7e-9ada5a27d783")
+	)
+	(junction
+		(at 129.54 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82430ee1-5d29-4ebe-b288-eb25c29d6b58")
+	)
+	(junction
+		(at 119.38 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9140c08e-5224-46b7-995a-18135a63ea14")
 	)
 	(junction
 		(at 109.22 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9754fac8-87ba-4a81-9a6f-d642d48f7790")
-	)
-	(junction
-		(at 119.38 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e0035b5e-a392-4d7b-8551-00df16113b43")
 	)
 	(no_connect
 		(at 53.34 74.93)
@@ -2675,6 +2714,16 @@
 			(type default)
 		)
 		(uuid "238f15f8-0dbb-4047-953e-489c5e5705f3")
+	)
+	(wire
+		(pts
+			(xy 119.38 52.07) (xy 129.54 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "287ade20-1936-4a20-aca2-1d3ab03fae81")
 	)
 	(wire
 		(pts
@@ -2738,16 +2787,6 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 49.53) (xy 119.38 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "727d9888-1aeb-4602-8ac4-4f1ee99735cc")
-	)
-	(wire
-		(pts
 			(xy 125.73 62.23) (xy 125.73 69.85)
 		)
 		(stroke
@@ -2798,16 +2837,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 57.15) (xy 119.38 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "abaf63a4-1036-4c51-8b7b-2fe51cb3c078")
-	)
-	(wire
-		(pts
 			(xy 137.16 85.09) (xy 144.78 85.09)
 		)
 		(stroke
@@ -2838,7 +2867,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 49.53) (xy 123.19 49.53)
+			(xy 109.22 49.53) (xy 123.19 49.53)
 		)
 		(stroke
 			(width 0)
@@ -2888,7 +2917,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 52.07) (xy 129.54 52.07)
+			(xy 88.9 52.07) (xy 119.38 52.07)
 		)
 		(stroke
 			(width 0)
@@ -2994,6 +3023,100 @@
 		(uuid "a8e3fa80-053b-45fc-aff4-3e21b600a079")
 	)
 	(symbol
+		(lib_id "power:Earth")
+		(at 88.9 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0da2397e-b581-4e31-86c4-a47c08a48bdb")
+		(property "Reference" "#PWR03"
+			(at 88.9 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Earth"
+			(at 88.9 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 88.9 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a04b56d2-aa5d-4fc9-a520-df5d139f97d9")
+		)
+		(instances
+			(project "Cyclone-PNP-Mainboard"
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/1bd1194e-01db-47f9-9bb5-6e432b5ab434"
+					(reference "#PWR031")
+					(unit 1)
+				)
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/2d2912f5-c886-4e60-90f5-6cb59876d36f"
+					(reference "#PWR030")
+					(unit 1)
+				)
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/2dfbccaa-bb6f-4aae-aa7b-2dce132018c7"
+					(reference "#PWR019")
+					(unit 1)
+				)
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
+					(reference "#PWR032")
+					(unit 1)
+				)
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/e68d1e89-a08b-4d04-83dd-8f9658d0be30"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 104.14 67.31 0)
 		(unit 1)
@@ -3084,10 +3207,6 @@
 				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/2dfbccaa-bb6f-4aae-aa7b-2dce132018c7"
 					(reference "J18")
-					(unit 1)
-				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/831b5c9f-9032-48fc-83f8-093169df5351"
-					(reference "J21")
 					(unit 1)
 				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
@@ -3187,10 +3306,6 @@
 					(reference "J26")
 					(unit 1)
 				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/831b5c9f-9032-48fc-83f8-093169df5351"
-					(reference "J29")
-					(unit 1)
-				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
 					(reference "J30")
 					(unit 1)
@@ -3284,10 +3399,6 @@
 					(reference "#PWR0115")
 					(unit 1)
 				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/831b5c9f-9032-48fc-83f8-093169df5351"
-					(reference "#PWR0130")
-					(unit 1)
-				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
 					(reference "#PWR0135")
 					(unit 1)
@@ -3300,8 +3411,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 88.9 85.09 90)
+		(lib_id "power:VBUS")
+		(at 129.54 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3309,9 +3420,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "34da8468-02de-4328-9d62-de21788065c2")
-		(property "Reference" "#PWR0108"
-			(at 95.25 85.09 0)
+		(fields_autoplaced yes)
+		(uuid "34150d9f-953b-476e-926e-a9f8a6558881")
+		(property "Reference" "#PWR04"
+			(at 129.54 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3321,8 +3433,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 92.964 85.344 90)
+		(property "Value" "VBUS"
+			(at 129.54 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3332,7 +3444,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 85.09 0)
+			(at 129.54 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3343,7 +3455,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 85.09 0)
+			(at 129.54 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3353,105 +3465,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 88.9 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "06d9c4d9-e505-4adf-8f81-50a7ba2f5458")
-		)
-		(instances
-			(project "Cyclone-PNP-Mainboard"
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/1bd1194e-01db-47f9-9bb5-6e432b5ab434"
-					(reference "#PWR0124")
-					(unit 1)
-				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/2d2912f5-c886-4e60-90f5-6cb59876d36f"
-					(reference "#PWR0119")
-					(unit 1)
-				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/2dfbccaa-bb6f-4aae-aa7b-2dce132018c7"
-					(reference "#PWR0114")
-					(unit 1)
-				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/831b5c9f-9032-48fc-83f8-093169df5351"
-					(reference "#PWR0129")
-					(unit 1)
-				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
-					(reference "#PWR0134")
-					(unit 1)
-				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/e68d1e89-a08b-4d04-83dd-8f9658d0be30"
-					(reference "#PWR0108")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 144.78 82.55 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "47f7ee20-742b-47ec-9159-dbe57ee9600d")
-		(property "Reference" "#PWR0138"
-			(at 138.43 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 140.716 82.296 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 144.78 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 144.78 82.55 0)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 129.54 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3462,32 +3477,28 @@
 			)
 		)
 		(pin "1"
-			(uuid "6405c581-7e55-4c7d-9624-19f8d87f88b9")
+			(uuid "0bf3ee78-7fdc-44f2-a9cf-0d162b544d33")
 		)
 		(instances
 			(project "Cyclone-PNP-Mainboard"
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/1bd1194e-01db-47f9-9bb5-6e432b5ab434"
-					(reference "#PWR0141")
+					(reference "#PWR011")
 					(unit 1)
 				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/2d2912f5-c886-4e60-90f5-6cb59876d36f"
-					(reference "#PWR0140")
+					(reference "#PWR010")
 					(unit 1)
 				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/2dfbccaa-bb6f-4aae-aa7b-2dce132018c7"
-					(reference "#PWR0139")
-					(unit 1)
-				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/831b5c9f-9032-48fc-83f8-093169df5351"
-					(reference "#PWR0142")
+					(reference "#PWR05")
 					(unit 1)
 				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
-					(reference "#PWR0143")
+					(reference "#PWR018")
 					(unit 1)
 				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/e68d1e89-a08b-4d04-83dd-8f9658d0be30"
-					(reference "#PWR0138")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -3495,7 +3506,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Capacitors:1206,10uF")
-		(at 119.38 53.34 0)
+		(at 119.38 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3506,7 +3517,7 @@
 		(fields_autoplaced yes)
 		(uuid "5d5cace8-10c2-4d42-bd5a-d993a64fd640")
 		(property "Reference" "C13"
-			(at 121.92 50.7999 0)
+			(at 121.92 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3517,160 +3528,6 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 121.92 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "PCM_JLCPCB:C_1206"
-			(at 117.602 53.34 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A106KBHNNNE_C13585.pdf"
-			(at 119.38 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "50V 10uF X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 119.38 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C13585"
-			(at 119.38 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "3698334"
-			(at 119.38 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" "0.035USD"
-			(at 119.38 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Process" "SMT"
-			(at 119.38 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Minimum Qty" "5"
-			(at 119.38 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Attrition Qty" "4"
-			(at 119.38 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Class" "Basic Component"
-			(at 119.38 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 119.38 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 119.38 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "CL31A106KBHNNNE"
-			(at 119.38 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage Rated" "50V"
 			(at 121.92 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3681,8 +3538,162 @@
 				(justify left)
 			)
 		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 117.602 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A106KBHNNNE_C13585.pdf"
+			(at 119.38 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "50V 10uF X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 119.38 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C13585"
+			(at 119.38 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "3698334"
+			(at 119.38 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.035USD"
+			(at 119.38 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Process" "SMT"
+			(at 119.38 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Minimum Qty" "5"
+			(at 119.38 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Attrition Qty" "4"
+			(at 119.38 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 119.38 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+			(at 119.38 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 119.38 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "CL31A106KBHNNNE"
+			(at 119.38 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rated" "50V"
+			(at 121.92 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left)
+			)
+		)
 		(property "Tolerance" "±10%"
-			(at 119.38 53.34 0)
+			(at 119.38 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3693,7 +3704,7 @@
 			)
 		)
 		(property "Capacitance" "10uF"
-			(at 119.38 53.34 0)
+			(at 119.38 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3704,7 +3715,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "X5R"
-			(at 119.38 53.34 0)
+			(at 119.38 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3734,113 +3745,12 @@
 					(reference "C14")
 					(unit 1)
 				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/831b5c9f-9032-48fc-83f8-093169df5351"
-					(reference "C17")
-					(unit 1)
-				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
 					(reference "C18")
 					(unit 1)
 				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/e68d1e89-a08b-4d04-83dd-8f9658d0be30"
 					(reference "C13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 129.54 59.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6036a7c4-cc26-4369-bf43-1115474a5e42")
-		(property "Reference" "#PWR0111"
-			(at 129.54 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 129.286 63.754 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 129.54 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d7d03d74-7dcf-43f4-8549-d2f97ffc7802")
-		)
-		(instances
-			(project "Cyclone-PNP-Mainboard"
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/1bd1194e-01db-47f9-9bb5-6e432b5ab434"
-					(reference "#PWR0127")
-					(unit 1)
-				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/2d2912f5-c886-4e60-90f5-6cb59876d36f"
-					(reference "#PWR0122")
-					(unit 1)
-				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/2dfbccaa-bb6f-4aae-aa7b-2dce132018c7"
-					(reference "#PWR0117")
-					(unit 1)
-				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/831b5c9f-9032-48fc-83f8-093169df5351"
-					(reference "#PWR0132")
-					(unit 1)
-				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
-					(reference "#PWR0137")
-					(unit 1)
-				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/e68d1e89-a08b-4d04-83dd-8f9658d0be30"
-					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -4113,10 +4023,6 @@
 					(reference "U10")
 					(unit 1)
 				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/831b5c9f-9032-48fc-83f8-093169df5351"
-					(reference "U13")
-					(unit 1)
-				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
 					(reference "U14")
 					(unit 1)
@@ -4210,10 +4116,6 @@
 					(reference "#PWR0113")
 					(unit 1)
 				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/831b5c9f-9032-48fc-83f8-093169df5351"
-					(reference "#PWR0128")
-					(unit 1)
-				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
 					(reference "#PWR0133")
 					(unit 1)
@@ -4226,8 +4128,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+24V")
-		(at 129.54 52.07 0)
+		(lib_id "power:Earth")
+		(at 144.78 82.55 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4236,9 +4138,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "845708df-1587-4906-8ef3-65444683e56a")
-		(property "Reference" "#PWR0110"
-			(at 129.54 55.88 0)
+		(uuid "79591961-a120-4907-9aa2-f4298cdfe137")
+		(property "Reference" "#PWR038"
+			(at 138.43 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4248,18 +4150,19 @@
 				)
 			)
 		)
-		(property "Value" "+24V"
-			(at 129.54 46.99 0)
+		(property "Value" "Earth"
+			(at 140.97 82.5499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 52.07 0)
+			(at 144.78 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4270,7 +4173,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 52.07 0)
+			(at 144.78 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4280,8 +4183,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 129.54 52.07 0)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 144.78 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4292,32 +4195,28 @@
 			)
 		)
 		(pin "1"
-			(uuid "cd7f3cc5-ec19-4fba-b216-981cab52458e")
+			(uuid "43618404-ae28-4a5e-848d-024250e92519")
 		)
 		(instances
 			(project "Cyclone-PNP-Mainboard"
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/1bd1194e-01db-47f9-9bb5-6e432b5ab434"
-					(reference "#PWR0126")
+					(reference "#PWR041")
 					(unit 1)
 				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/2d2912f5-c886-4e60-90f5-6cb59876d36f"
-					(reference "#PWR0121")
+					(reference "#PWR040")
 					(unit 1)
 				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/2dfbccaa-bb6f-4aae-aa7b-2dce132018c7"
-					(reference "#PWR0116")
-					(unit 1)
-				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/831b5c9f-9032-48fc-83f8-093169df5351"
-					(reference "#PWR0131")
+					(reference "#PWR039")
 					(unit 1)
 				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
-					(reference "#PWR0136")
+					(reference "#PWR042")
 					(unit 1)
 				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/e68d1e89-a08b-4d04-83dd-8f9658d0be30"
-					(reference "#PWR0110")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -4413,10 +4312,6 @@
 					(reference "J4")
 					(unit 1)
 				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/831b5c9f-9032-48fc-83f8-093169df5351"
-					(reference "J15")
-					(unit 1)
-				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
 					(reference "J16")
 					(unit 1)
@@ -4461,7 +4356,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0603"
+		(property "Footprint" "PCM_JLCPCB:R_1206"
 			(at 47.752 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -4701,10 +4596,6 @@
 					(reference "R8")
 					(unit 1)
 				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/831b5c9f-9032-48fc-83f8-093169df5351"
-					(reference "R28")
-					(unit 1)
-				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
 					(reference "R29")
 					(unit 1)
@@ -4747,7 +4638,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.7"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
 			(at 130.5052 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -4800,10 +4691,6 @@
 					(reference "C55")
 					(unit 1)
 				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/831b5c9f-9032-48fc-83f8-093169df5351"
-					(reference "C64")
-					(unit 1)
-				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
 					(reference "C67")
 					(unit 1)
@@ -4849,7 +4736,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:C_0603"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 107.442 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -5056,10 +4943,6 @@
 					(reference "C8")
 					(unit 1)
 				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/831b5c9f-9032-48fc-83f8-093169df5351"
-					(reference "C11")
-					(unit 1)
-				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
 					(reference "C12")
 					(unit 1)
@@ -5153,16 +5036,106 @@
 					(reference "#PWR0145")
 					(unit 1)
 				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/831b5c9f-9032-48fc-83f8-093169df5351"
-					(reference "#PWR0148")
-					(unit 1)
-				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
 					(reference "#PWR0149")
 					(unit 1)
 				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/e68d1e89-a08b-4d04-83dd-8f9658d0be30"
 					(reference "#PWR0144")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 129.54 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f40dec8b-5701-4248-80ad-89c5991eaef7")
+		(property "Reference" "#PWR033"
+			(at 129.54 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Earth"
+			(at 129.54 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 129.54 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "af1b1ff3-81ad-4023-8905-24bdca046adb")
+		)
+		(instances
+			(project "Cyclone-PNP-Mainboard"
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/1bd1194e-01db-47f9-9bb5-6e432b5ab434"
+					(reference "#PWR036")
+					(unit 1)
+				)
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/2d2912f5-c886-4e60-90f5-6cb59876d36f"
+					(reference "#PWR035")
+					(unit 1)
+				)
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/2dfbccaa-bb6f-4aae-aa7b-2dce132018c7"
+					(reference "#PWR034")
+					(unit 1)
+				)
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
+					(reference "#PWR037")
+					(unit 1)
+				)
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/e68d1e89-a08b-4d04-83dd-8f9658d0be30"
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)

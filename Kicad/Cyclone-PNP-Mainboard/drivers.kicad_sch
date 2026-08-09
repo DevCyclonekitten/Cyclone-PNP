@@ -346,17 +346,6 @@
 		)
 		(uuid "41420adf-84d8-4065-a6ca-f057243eaadd")
 	)
-	(hierarchical_label "R2DIAG"
-		(shape input)
-		(at 82.55 77.47 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4718b98b-a121-417b-bee5-c138d8862ac7")
-	)
 	(hierarchical_label "MOV_UART"
 		(shape input)
 		(at 38.1 123.19 180)
@@ -367,28 +356,6 @@
 			(justify right)
 		)
 		(uuid "53b8a6a1-3b18-46fe-8588-4a05c98c712f")
-	)
-	(hierarchical_label "R2DIR"
-		(shape input)
-		(at 82.55 72.39 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5becb3df-3c86-42a7-851e-2c1303e01f3c")
-	)
-	(hierarchical_label "R2STEP"
-		(shape input)
-		(at 82.55 69.85 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5dbbc0e8-70ae-4e81-9a3d-65b35557edae")
 	)
 	(hierarchical_label "XDIAG"
 		(shape input)
@@ -478,17 +445,6 @@
 		)
 		(uuid "ac8cfe8e-c788-46b2-9f19-f3f3c47f5bcc")
 	)
-	(hierarchical_label "ROT_UART"
-		(shape input)
-		(at 82.55 90.17 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b0c88967-af68-44f7-9cfa-5a5ac597df1d")
-	)
 	(hierarchical_label "Y1DIR"
 		(shape input)
 		(at 38.1 72.39 180)
@@ -521,17 +477,6 @@
 			(justify right)
 		)
 		(uuid "c8d2db72-b51d-4a27-b626-c050d79b327f")
-	)
-	(hierarchical_label "R2EN"
-		(shape input)
-		(at 82.55 74.93 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d91e28bb-f660-416d-8a2a-1e193de8efd5")
 	)
 	(hierarchical_label "Y2EN"
 		(shape input)
@@ -848,85 +793,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 82.55 82.55 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7287850b-a035-463e-ac95-f6aa156f5e94")
-		(property "Reference" "#PWR010"
-			(at 86.36 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 78.74 82.5499 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 82.55 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 82.55 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 82.55 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "db0d6afa-1b17-4801-bf18-4ea264e858ff")
-		)
-		(instances
-			(project "Cyclone-PNP-Mainboard"
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611"
-					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 38.1 115.57 270)
 		(unit 1)
@@ -1000,85 +866,6 @@
 			(project "Cyclone-PNP-Mainboard"
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611"
 					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 82.55 85.09 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7b44ea35-f180-4819-acd6-25f640d90e4c")
-		(property "Reference" "#PWR018"
-			(at 76.2 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 78.74 85.0899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 82.55 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 82.55 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 82.55 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8772f5fc-add1-4c6a-b858-76bc10f888cd")
-		)
-		(instances
-			(project "Cyclone-PNP-Mainboard"
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611"
-					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -1902,122 +1689,6 @@
 			(project "Cyclone-PNP-Mainboard"
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611"
 					(page "5")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 82.55 67.31)
-		(size 16.51 25.4)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "831b5c9f-9032-48fc-83f8-093169df5351")
-		(property "Sheetname" "stepstick4"
-			(at 82.55 66.5984 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "stepstick.kicad_sch"
-			(at 82.55 93.2946 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "DIAG" input
-			(at 82.55 77.47 180)
-			(uuid "f600facc-7da7-492c-a674-73e4703b47e2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DIR" input
-			(at 82.55 72.39 180)
-			(uuid "a7e1f8ef-ac52-4ab5-8eb7-5cc992f73a6f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "ENABLE" input
-			(at 82.55 74.93 180)
-			(uuid "3c9bcdb7-bb0b-4f71-98af-f684e19a267a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "MS1" input
-			(at 82.55 82.55 180)
-			(uuid "3297e3b2-208a-4fc7-bba7-c0ea5a661242")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "MS2" input
-			(at 82.55 85.09 180)
-			(uuid "0e5b35d3-e80c-424d-9226-42d015efffdb")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "STEP" input
-			(at 82.55 69.85 180)
-			(uuid "ae02c61c-ac11-4124-aed4-7a306b19d669")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "UART" input
-			(at 82.55 90.17 180)
-			(uuid "0a50b7bb-df00-4ace-8f05-6be67b2e4dd4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "Cyclone-PNP-Mainboard"
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611"
-					(page "8")
 				)
 			)
 		)
