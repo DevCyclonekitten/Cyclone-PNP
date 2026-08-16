@@ -52,8 +52,8 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "corner_radius": 5.0,
+          "corner_smoothing": 1,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -162,7 +162,7 @@
         "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -677,7 +677,7 @@
         "uuid": "48949b0d-f103-41cb-978d-7abd4fb79ac0"
       }
     ],
-    "used_designators": "H1-4,#PWR1-5,#PWR10-11,#PWR18-61,#PWR82-85,TP1-31,JP1-6,R1-6,R9-14,R23,R26-28,R30-52,F2-5,U1-8,U13,Q5-10,J1-2,J5-7,J10,J15,J21,J23-24,J29,J31,C1-4,C6-7,C11,C17,C19-26,C59-60,C62-63,D1-3,D11-12,A1",
+    "used_designators": "H1-6,#PWR1-5,#PWR10-11,#PWR18-65,#PWR82-85,TP1-31,JP1-6,R1-6,R9-14,R23,R26-28,R30-52,F2-5,U1-8,U13,Q5-10,J1-2,J5-7,J10,J15,J21,J23-24,J29,J31,C1-4,C6-7,C11,C17,C19-26,C59-60,C62-65,D1-3,D11-12,A1-2",
     "variants": []
   },
   "sheets": [
