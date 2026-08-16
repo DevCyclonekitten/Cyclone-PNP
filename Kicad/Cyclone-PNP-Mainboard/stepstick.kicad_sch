@@ -2194,6 +2194,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+24V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+24V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+24V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+24V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+24V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_names
@@ -2481,145 +2620,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:VBUS"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "VBUS"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"VBUS\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "VBUS_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "VBUS_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(junction
 		(at 125.73 80.01)
@@ -2646,12 +2646,6 @@
 		(uuid "56a2c6c2-8166-407b-be7e-9ada5a27d783")
 	)
 	(junction
-		(at 129.54 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "82430ee1-5d29-4ebe-b288-eb25c29d6b58")
-	)
-	(junction
 		(at 119.38 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2662,6 +2656,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9754fac8-87ba-4a81-9a6f-d642d48f7790")
+	)
+	(junction
+		(at 129.54 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "98d015ff-04d6-46f2-8e36-69632554eeac")
+	)
+	(junction
+		(at 129.54 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fed5cd6e-c00c-421e-8b7f-3b30fd374025")
 	)
 	(no_connect
 		(at 53.34 74.93)
@@ -2787,6 +2793,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 43.18) (xy 129.54 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74c3a38a-f184-4a11-862d-89ab281df3ab")
+	)
+	(wire
+		(pts
 			(xy 125.73 62.23) (xy 125.73 69.85)
 		)
 		(stroke
@@ -2834,6 +2850,16 @@
 			(type default)
 		)
 		(uuid "a02471db-7ca9-4bc3-be1a-976d61fdc15a")
+	)
+	(wire
+		(pts
+			(xy 129.54 46.99) (xy 129.54 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a04f4cfc-73ff-42f2-bdf5-d55ad4f5d9fa")
 	)
 	(wire
 		(pts
@@ -3405,100 +3431,6 @@
 				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/e68d1e89-a08b-4d04-83dd-8f9658d0be30"
 					(reference "#PWR0109")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VBUS")
-		(at 129.54 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "34150d9f-953b-476e-926e-a9f8a6558881")
-		(property "Reference" "#PWR04"
-			(at 129.54 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VBUS"
-			(at 129.54 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 129.54 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0bf3ee78-7fdc-44f2-a9cf-0d162b544d33")
-		)
-		(instances
-			(project "Cyclone-PNP-Mainboard"
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/1bd1194e-01db-47f9-9bb5-6e432b5ab434"
-					(reference "#PWR011")
-					(unit 1)
-				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/2d2912f5-c886-4e60-90f5-6cb59876d36f"
-					(reference "#PWR010")
-					(unit 1)
-				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/2dfbccaa-bb6f-4aae-aa7b-2dce132018c7"
-					(reference "#PWR05")
-					(unit 1)
-				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
-					(reference "#PWR018")
-					(unit 1)
-				)
-				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/e68d1e89-a08b-4d04-83dd-8f9658d0be30"
-					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -4318,6 +4250,101 @@
 				)
 				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/e68d1e89-a08b-4d04-83dd-8f9658d0be30"
 					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+24V")
+		(at 129.54 46.99 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9642ad98-c51b-47ad-bbfb-2cd24eedaaa6")
+		(property "Reference" "#PWR059"
+			(at 125.73 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+24V"
+			(at 133.35 46.9899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+24V\""
+			(at 129.54 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ac1b4e61-eb0b-4ca7-b5ad-d922ef6df6ef")
+		)
+		(instances
+			(project "Cyclone-PNP-Mainboard"
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/1bd1194e-01db-47f9-9bb5-6e432b5ab434"
+					(reference "#PWR064")
+					(unit 1)
+				)
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/2d2912f5-c886-4e60-90f5-6cb59876d36f"
+					(reference "#PWR063")
+					(unit 1)
+				)
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/2dfbccaa-bb6f-4aae-aa7b-2dce132018c7"
+					(reference "#PWR062")
+					(unit 1)
+				)
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/c9d4ddcd-0870-490c-afbb-5a35efa146c5"
+					(reference "#PWR065")
+					(unit 1)
+				)
+				(path "/48949b0d-f103-41cb-978d-7abd4fb79ac0/b68fe36a-e560-4614-9652-f7ab7986b611/e68d1e89-a08b-4d04-83dd-8f9658d0be30"
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
