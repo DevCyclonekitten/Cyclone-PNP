@@ -1,0 +1,1 @@
+sudo /home/cyclone/.pico-sdk/picotool/2.2.0-a4/picotool/picotool load /home/cyclone/Projects/VSV-Documents/Production/Coding/Main-Board/build/Main-Board.elf -fx 

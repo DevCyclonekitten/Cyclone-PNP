@@ -546,7 +546,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../../3D Modelling/Mainboard-Mount/Cyclone-PNP-Mainboard.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -677,7 +677,7 @@
         "uuid": "48949b0d-f103-41cb-978d-7abd4fb79ac0"
       }
     ],
-    "used_designators": "H1-6,#PWR1-5,#PWR10-11,#PWR18-65,#PWR82-85,TP1-31,JP1-6,R1-6,R9-14,R23,R26-28,R30-52,F2-5,U1-8,U13,Q5-10,J1-2,J5-7,J10,J15,J21,J23-24,J29,J31,C1-4,C6-7,C11,C17,C19-26,C59-60,C62-65,D1-3,D11-12,A1-2",
+    "used_designators": "A1-2,C1-4,C6-7,C11,C17,C19-26,C59-60,C62-65,H1-6,#PWR1-5,#PWR10-11,#PWR18-65,#PWR82-85,TP1-31,JP1-6,R1-6,R9-14,R23,R26-28,R30-54,M1,F2-5,Q5-10,D1-4,D11-12,U1-8,U13,J1-2,J5-7,J10,J15,J21,J23-24,J29,J31,CN1",
     "variants": []
   },
   "sheets": [
