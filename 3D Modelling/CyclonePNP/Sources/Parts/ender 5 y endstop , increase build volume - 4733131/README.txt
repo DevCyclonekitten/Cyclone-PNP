@@ -1,0 +1,4 @@
+ender 5 y endstop , increase build volume by hansvanlin on Thingiverse: https://www.thingiverse.com/thing:4733131
+
+Summary:
+Endstop plate designed to increase the build area from 220mm to 230mm.Cut a small piece from the corner bracket and use different bolt.You need to update the firmware and adjust configuration.hUpdate: pushed the build area to 255mm x 255mmhttps://m.facebook.com/groups/ender5creality/permalink/2020050964814823/V2 is a longer version for if you want to remove the corner bracket completely if you want to create more build area e.g. to 265mm x 265mm. Change bed size in config file to 265.Bracket can be adjusted on the 2020 profile.In case you want to mount a CR touch without limiting the x range use this bracket; https://www.thingiverse.com/thing:5218800https://youtu.be/5g5ITad61xc
